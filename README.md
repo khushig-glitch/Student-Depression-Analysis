@@ -46,9 +46,8 @@ A dashboard analyzing how lifestyle and academic factors (sleep, study hours, ac
 tableau-student-depression-dashboard/
 │
 ├── README.md
-├── StudentCountAnalysis.twbx     # Tableau packaged workbook (if included)
-└── screenshots/
-    └── student-count-analysis-dashboard.png
+├── StudentCountAnalysis.twbx     # Tableau packaged workbook 
+└── student-count-analysis-dashboard.png
 ```
 
 ---
@@ -75,7 +74,7 @@ This project uses a student lifestyle and mental health dataset, examining how s
 
 The raw file is larger than GitHub's comfortable size limit, so it's hosted externally:
 
-**📥 Download the dataset:** [Google Drive link](PASTE_YOUR_DRIVE_LINK_HERE)
+**📥 Download the dataset:** [Google Drive link](https://drive.google.com/file/d/1ZF75B7Xuxbh-tS6bw4i4Try6xekFCzwM/view?usp=sharing)
 
 > Make sure sharing is set to "Anyone with the link → Viewer" on Google Drive so the link works for anyone visiting this repo.
 
@@ -84,21 +83,9 @@ The raw file is larger than GitHub's comfortable size limit, so it's hosted exte
 ## 🚀 How to Use
 
 1. Clone or download this repository.
-2. Download the dataset from the [Google Drive link](PASTE_YOUR_DRIVE_LINK_HERE) above, or import it into your own SQL Server instance and apply the cleaning steps above.
+2. Download the dataset from the [Google Drive link](https://drive.google.com/file/d/1ZF75B7Xuxbh-tS6bw4i4Try6xekFCzwM/view?usp=sharing) above, or import it into your own SQL Server instance and apply the cleaning steps above.
 3. Open `StudentCountAnalysis.twbx` in Tableau Desktop (if included) and point the data source to your SQL Server connection.
 4. Explore the Student Count Analysis Dashboard across sleep, study hours, satisfaction, academic pressure, and financial stress.
-
----
-
-## 📷 Preview
-
-See the `screenshots/` folder for a preview of the dashboard.
-
----
-
-## ⚠️ A Note on Sensitive Data
-
-This dataset touches on student depression and mental health. Since it's being made public on GitHub, double-check it's genuinely anonymized/synthetic (no names, student IDs traceable to real individuals, or other identifying details) before uploading it anywhere public.
 
 ---
 
